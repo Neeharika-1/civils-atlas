@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-24T10:40:10.980412+00:00",
+  "updated_at": "2026-11-25T09:31:04.018147+00:00",
   "scope": "AP Finance primary PDFs only; extraction is not verification. Other publishers remain separate access obligations.",
   "attempted": 4,
   "pending": 0,
@@ -8,7 +8,7 @@
     {
       "url": "https://apfinance.gov.in/images/BE_2026-27_CBRO_Guidelines.pdf",
       "source": "AP Finance / budget / orders",
-      "checked_at": "2026-11-24T10:40:05.368431+00:00",
+      "checked_at": "2026-11-25T09:30:56.926163+00:00",
       "status": "machine_text_extracted",
       "human_verified": false,
       "pages": 4,
@@ -30,7 +30,7 @@
     {
       "url": "https://apfinance.gov.in/images/Budget_Outreach_2026-27_Memo.pdf",
       "source": "AP Finance / budget / orders",
-      "checked_at": "2026-11-24T10:40:05.368857+00:00",
+      "checked_at": "2026-11-25T09:30:56.926722+00:00",
       "status": "machine_text_extracted",
       "human_verified": false,
       "pages": 2,
@@ -52,7 +52,7 @@
     {
       "url": "https://apfinance.gov.in/images/Budget_Outreach_Programme_2026-27_Circular_Memo.pdf",
       "source": "AP Finance / budget / orders",
-      "checked_at": "2026-11-24T10:40:05.370058+00:00",
+      "checked_at": "2026-11-25T09:30:56.927029+00:00",
       "status": "machine_text_extracted",
       "human_verified": false,
       "pages": 3,
@@ -74,7 +74,7 @@
     {
       "url": "https://apfinance.gov.in/images/Smart_Metering.pdf",
       "source": "AP Finance / budget / orders",
-      "checked_at": "2026-11-24T10:40:06.681423+00:00",
+      "checked_at": "2026-11-25T09:30:58.577861+00:00",
       "status": "machine_text_extracted",
       "human_verified": false,
       "pages": 2,
