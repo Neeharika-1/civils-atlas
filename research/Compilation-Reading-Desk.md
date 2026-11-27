@@ -1,5 +1,5 @@
 # Compilation reading desk
-2026-11-26T09:09:27.309553+00:00
+2026-11-27T09:25:01.857875+00:00
 Secondary sources. Collection dates are not article publication dates; links are not verified study notes.
 
 ## First Principles IAS topic archive
@@ -50,9 +50,6 @@ https://www.firstprinciplesias.com/current-affairs
 
 https://www.legacyias.com/feed/
 
-- [Current Affairs 14 November 2026](https://www.legacyias.com/current-affairs-14-november-2026/)
-- [Editorials/Opinions Analysis For UPSC 16 November 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-16-november-2026/)
-- [PIB Summaries 16 November 2026](https://www.legacyias.com/pib-summaries-16-november-2026/)
 - [Editorials/Opinions Analysis For UPSC 17 November 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-17-november-2026/)
 - [PIB Summaries 17 November 2026](https://www.legacyias.com/pib-summaries-17-november-2026/)
 - [Current Affairs 16 November 2026](https://www.legacyias.com/current-affairs-16-november-2026/)
@@ -90,6 +87,9 @@ https://www.legacyias.com/feed/
 - [Current Affairs 26 November 2026](https://www.legacyias.com/current-affairs-26-november-2026/)
 - [Editorials/Opinions Analysis For UPSC 26 November 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-26-november-2026/)
 - [PIB Summaries 26 November 2026](https://www.legacyias.com/pib-summaries-26-november-2026/)
+- [Editorials/Opinions Analysis For UPSC 27 November 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-27-november-2026/)
+- [PIB Summaries 27 November 2026](https://www.legacyias.com/pib-summaries-27-november-2026/)
+- [Current Affairs Quiz 26 November 2026](https://www.legacyias.com/current-affairs-quiz-26-november-2026/)
 ## Insights IAS daily current affairs and PIB digest
 
 https://www.insightsonindia.com/feed/
@@ -116,6 +116,7 @@ https://www.insightsonindia.com/feed/
 - [UPSC Current Affairs Quiz – 24 November 2026 | Daily Prelims Quiz](https://www.insightsonindia.com/2026/11/24/upsc-current-affairs-quiz-24-november-2026-daily-prelims-quiz/)
 - [UPSC CURRENT AFFAIRS 24 NOVEMBER 2026](https://www.insightsonindia.com/2026/11/24/upsc-current-affairs-24-november-2026/)
 - [UPSC CURRENT AFFAIRS – 25 NOVEMBER 2026](https://www.insightsonindia.com/2026/11/25/upsc-current-affairs-25-november-2026/)
+- [UPSC Editorials Quiz : 27 November 2026](https://www.insightsonindia.com/2026/11/27/upsc-editorials-quiz-27-november-2026/)
 ## ForumIAS 9 PM monthly newspaper compilations
 Historical monthly archive; inspect edition dates, not collection date.
 https://forumias.com/blog/tag/9-pm-monthly/
