@@ -1,5 +1,5 @@
 # Compilation reading desk
-2026-11-27T09:25:01.857875+00:00
+2026-11-28T08:40:14.801466+00:00
 Secondary sources. Collection dates are not article publication dates; links are not verified study notes.
 
 ## First Principles IAS topic archive
@@ -50,12 +50,6 @@ https://www.firstprinciplesias.com/current-affairs
 
 https://www.legacyias.com/feed/
 
-- [Editorials/Opinions Analysis For UPSC 17 November 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-17-november-2026/)
-- [PIB Summaries 17 November 2026](https://www.legacyias.com/pib-summaries-17-november-2026/)
-- [Current Affairs 16 November 2026](https://www.legacyias.com/current-affairs-16-november-2026/)
-- [Current Affairs Quiz 16 November 2026](https://www.legacyias.com/current-affairs-quiz-16-november-2026/)
-- [Current Affairs Quiz 18 November 2026](https://www.legacyias.com/current-affairs-quiz-18-november-2026/)
-- [Current Affairs 18 November 2026](https://www.legacyias.com/current-affairs-18-november-2026/)
 - [Editorials/Opinions Analysis For UPSC 18 November 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-18-november-2026/)
 - [PIB Summaries 18 November 2026](https://www.legacyias.com/pib-summaries-18-november-2026/)
 - [Current Affairs Quiz 17 November 2026](https://www.legacyias.com/current-affairs-quiz-17-november-2026/)
@@ -90,6 +84,12 @@ https://www.legacyias.com/feed/
 - [Editorials/Opinions Analysis For UPSC 27 November 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-27-november-2026/)
 - [PIB Summaries 27 November 2026](https://www.legacyias.com/pib-summaries-27-november-2026/)
 - [Current Affairs Quiz 26 November 2026](https://www.legacyias.com/current-affairs-quiz-26-november-2026/)
+- [Current Affairs 28 November 2026](https://www.legacyias.com/current-affairs-28-november-2026/)
+- [Current Affairs Quiz 28 November 2026](https://www.legacyias.com/current-affairs-quiz-28-november-2026/)
+- [Editorials/Opinions Analysis For UPSC 28 November 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-28-november-2026/)
+- [PIB Summaries 28 November 2026](https://www.legacyias.com/pib-summaries-28-november-2026/)
+- [Current Affairs Quiz 27 November 2026](https://www.legacyias.com/current-affairs-quiz-27-november-2026/)
+- [Current Affairs 27 November 2026](https://www.legacyias.com/current-affairs-27-november-2026/)
 ## Insights IAS daily current affairs and PIB digest
 
 https://www.insightsonindia.com/feed/
