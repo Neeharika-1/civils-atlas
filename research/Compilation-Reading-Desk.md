@@ -1,5 +1,5 @@
 # Compilation reading desk
-2026-11-28T08:40:14.801466+00:00
+2026-11-29T08:17:15.885477+00:00
 Secondary sources. Collection dates are not article publication dates; links are not verified study notes.
 
 ## First Principles IAS topic archive
@@ -117,6 +117,7 @@ https://www.insightsonindia.com/feed/
 - [UPSC CURRENT AFFAIRS 24 NOVEMBER 2026](https://www.insightsonindia.com/2026/11/24/upsc-current-affairs-24-november-2026/)
 - [UPSC CURRENT AFFAIRS – 25 NOVEMBER 2026](https://www.insightsonindia.com/2026/11/25/upsc-current-affairs-25-november-2026/)
 - [UPSC Editorials Quiz : 27 November 2026](https://www.insightsonindia.com/2026/11/27/upsc-editorials-quiz-27-november-2026/)
+- [UPSC CURRENT AFFAIRS – 28 NOVEMBER 2026](https://www.insightsonindia.com/2026/11/28/upsc-current-affairs-28-november-2026/)
 ## ForumIAS 9 PM monthly newspaper compilations
 Historical monthly archive; inspect edition dates, not collection date.
 https://forumias.com/blog/tag/9-pm-monthly/
