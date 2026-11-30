@@ -1,5 +1,5 @@
 # Compilation reading desk
-2026-11-29T08:17:15.885477+00:00
+2026-11-30T09:25:25.018722+00:00
 Secondary sources. Collection dates are not article publication dates; links are not verified study notes.
 
 ## First Principles IAS topic archive
@@ -50,10 +50,6 @@ https://www.firstprinciplesias.com/current-affairs
 
 https://www.legacyias.com/feed/
 
-- [Editorials/Opinions Analysis For UPSC 18 November 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-18-november-2026/)
-- [PIB Summaries 18 November 2026](https://www.legacyias.com/pib-summaries-18-november-2026/)
-- [Current Affairs Quiz 17 November 2026](https://www.legacyias.com/current-affairs-quiz-17-november-2026/)
-- [Current Affairs 17 November 2026](https://www.legacyias.com/current-affairs-17-november-2026/)
 - [Current Affairs Quiz 19 November 2026](https://www.legacyias.com/current-affairs-quiz-19-november-2026/)
 - [Current Affairs 19 November 2026](https://www.legacyias.com/current-affairs-19-november-2026/)
 - [Editorials/Opinions Analysis For UPSC 19 November 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-19-november-2026/)
@@ -90,6 +86,10 @@ https://www.legacyias.com/feed/
 - [PIB Summaries 28 November 2026](https://www.legacyias.com/pib-summaries-28-november-2026/)
 - [Current Affairs Quiz 27 November 2026](https://www.legacyias.com/current-affairs-quiz-27-november-2026/)
 - [Current Affairs 27 November 2026](https://www.legacyias.com/current-affairs-27-november-2026/)
+- [Current Affairs Quiz 30 November 2026](https://www.legacyias.com/current-affairs-quiz-30-november-2026/)
+- [Current Affairs 30 November 2026](https://www.legacyias.com/current-affairs-30-november-2026/)
+- [Editorials/Opinions Analysis For UPSC 30 November 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-30-november-2026/)
+- [PIB Summaries 30 November 2026](https://www.legacyias.com/pib-summaries-30-november-2026/)
 ## Insights IAS daily current affairs and PIB digest
 
 https://www.insightsonindia.com/feed/
