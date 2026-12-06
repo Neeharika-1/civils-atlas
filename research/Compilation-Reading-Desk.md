@@ -1,5 +1,5 @@
 # Compilation reading desk
-2026-12-05T08:46:22.656969+00:00
+2026-12-06T08:31:07.968642+00:00
 Secondary sources. Collection dates are not article publication dates; links are not verified study notes.
 
 ## First Principles IAS topic archive
@@ -126,6 +126,7 @@ https://www.insightsonindia.com/feed/
 - [UPSC CURRENT AFFAIRS – 3 DECEMBER 2026](https://www.insightsonindia.com/2026/12/03/upsc-current-affairs-3-december-2026/)
 - [UPSC Current Affairs Quiz – 5 December 2026 | Daily Prelims Quiz](https://www.insightsonindia.com/2026/12/05/upsc-current-affairs-quiz-5-december-2026-daily-prelims-quiz/)
 - [UPSC Editorials Quiz : 5 December 2026](https://www.insightsonindia.com/2026/12/05/upsc-editorials-quiz-5-december-2026/)
+- [UPSC CURRENT AFFAIRS – 5 DECEMBER 2026](https://www.insightsonindia.com/2026/12/05/upsc-current-affairs-5-december-2026/)
 ## ForumIAS 9 PM monthly newspaper compilations
 Historical monthly archive; inspect edition dates, not collection date.
 https://forumias.com/blog/tag/9-pm-monthly/
