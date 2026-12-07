@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-06T08:31:07.968642+00:00",
+  "updated_at": "2026-12-07T09:25:38.344625+00:00",
   "tested": 6,
-  "working": 5,
-  "new_links": 1,
+  "working": 6,
+  "new_links": 8,
   "scope": "Compilation metadata only; publisher text is not copied, and original source utilisation/facts are not verified.",
   "results": [
     {
@@ -10,7 +10,7 @@
       "source_id": "first-principles",
       "category": "Secondary compilations",
       "url": "https://www.firstprinciplesias.com/current-affairs",
-      "time": "2026-12-06T08:30:59.794994+00:00",
+      "time": "2026-12-07T09:25:35.103396+00:00",
       "status": "ok",
       "discovered": 25,
       "attempts": [
@@ -33,19 +33,21 @@
       "source_id": "legacy-daily",
       "category": "Secondary compilations",
       "url": "https://www.legacyias.com/feed/",
-      "time": "2026-12-06T08:30:59.795403+00:00",
-      "status": "failed",
-      "discovered": 0,
+      "time": "2026-12-07T09:25:35.103901+00:00",
+      "status": "ok",
+      "discovered": 5,
       "attempts": [
         {
           "url": "https://www.legacyias.com/feed/",
           "format": "rss",
-          "status": "failed",
-          "error": "HTTPSConnectionPool(host='www.legacyias.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.legacyias.com', port=443) at 0x79206d58e480>, 'Connection to www.legacyias.com timed out. (connect timeout=8)'))"
+          "status": "ok",
+          "http_status": 200,
+          "discovered": 10
         }
       ],
       "source_read": false,
-      "error": "HTTPSConnectionPool(host='www.legacyias.com', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.legacyias.com', port=443) at 0x79206d58e480>, 'Connection to www.legacyias.com timed out. (connect timeout=8)'))",
+      "route_used": "https://www.legacyias.com/feed/",
+      "fallback_used": false,
       "secondary_source": true,
       "coverage_note": ""
     },
@@ -54,9 +56,9 @@
       "source_id": "insights-daily",
       "category": "Secondary compilations",
       "url": "https://www.insightsonindia.com/feed/",
-      "time": "2026-12-06T08:30:59.795747+00:00",
+      "time": "2026-12-07T09:25:35.104110+00:00",
       "status": "ok",
-      "discovered": 1,
+      "discovered": 3,
       "attempts": [
         {
           "url": "https://www.insightsonindia.com/feed/",
@@ -77,7 +79,7 @@
       "source_id": "forum-monthly",
       "category": "Secondary compilations",
       "url": "https://forumias.com/blog/tag/9-pm-monthly/",
-      "time": "2026-12-06T08:30:59.797525+00:00",
+      "time": "2026-12-07T09:25:35.105156+00:00",
       "status": "ok",
       "discovered": 10,
       "attempts": [
@@ -100,7 +102,7 @@
       "source_id": "legacy-pib-daily",
       "category": "Secondary compilations",
       "url": "https://www.legacyias.com/current-affairs-datewise/daily-pib-summaries/",
-      "time": "2026-12-06T08:30:59.798668+00:00",
+      "time": "2026-12-07T09:25:35.105892+00:00",
       "status": "ok",
       "discovered": 1,
       "attempts": [
@@ -123,7 +125,7 @@
       "source_id": "legacy-pib-monthly",
       "category": "Secondary compilations",
       "url": "https://www.legacyias.com/pib-monthly-compilations/",
-      "time": "2026-12-06T08:31:01.601308+00:00",
+      "time": "2026-12-07T09:25:35.718126+00:00",
       "status": "ok",
       "discovered": 20,
       "attempts": [
