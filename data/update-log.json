@@ -4,7 +4,7 @@
     "source_id": "ap-finance",
     "category": "Andhra Pradesh",
     "url": "https://apfinance.gov.in/",
-    "time": "2026-12-07T09:25:01.187486+00:00",
+    "time": "2026-12-08T11:37:46.582016+00:00",
     "status": "ok",
     "discovered": 6,
     "attempts": [
@@ -25,7 +25,7 @@
     "source_id": "ap-ipr",
     "category": "Andhra Pradesh",
     "url": "https://ipr.ap.nic.in/press-releases.html",
-    "time": "2026-12-07T09:25:00.935054+00:00",
+    "time": "2026-12-08T11:37:46.449082+00:00",
     "status": "failed",
     "discovered": 0,
     "attempts": [
@@ -45,18 +45,18 @@
         "url": "https://ipr.ap.gov.in/",
         "format": "html",
         "status": "failed",
-        "error": "HTTPSConnectionPool(host='ipr.ap.gov.in', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='ipr.ap.gov.in', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+        "error": "HTTPSConnectionPool(host='ipr.ap.gov.in', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ipr.ap.gov.in', port=443) at 0x755cc8f33e00>, 'Connection to ipr.ap.gov.in timed out. (connect timeout=8)'))"
       }
     ],
     "source_read": false,
-    "error": "HTTPSConnectionPool(host='ipr.ap.gov.in', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError(\"HTTPSConnection(host='ipr.ap.gov.in', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+    "error": "HTTPSConnectionPool(host='ipr.ap.gov.in', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='ipr.ap.gov.in', port=443) at 0x755cc8f33e00>, 'Connection to ipr.ap.gov.in timed out. (connect timeout=8)'))"
   },
   {
     "source": "AP government orders portal",
     "source_id": "ap-orders",
     "category": "Andhra Pradesh",
     "url": "https://goir.ap.gov.in/",
-    "time": "2026-12-07T09:25:01.369192+00:00",
+    "time": "2026-12-08T11:37:46.902160+00:00",
     "status": "failed",
     "discovered": 0,
     "attempts": [
@@ -81,7 +81,7 @@
     "source_id": "appsc",
     "category": "Andhra Pradesh",
     "url": "https://psc.ap.gov.in/",
-    "time": "2026-12-07T09:25:01.752787+00:00",
+    "time": "2026-12-08T11:37:47.629229+00:00",
     "status": "failed",
     "discovered": 0,
     "attempts": [
@@ -89,7 +89,7 @@
         "url": "https://psc.ap.gov.in/",
         "format": "portal",
         "status": "failed",
-        "error": "HTTPSConnectionPool(host='psc.ap.gov.in', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='psc.ap.gov.in', port=443) at 0x79c7f15c6330>, 'Connection to psc.ap.gov.in timed out. (connect timeout=8)'))"
+        "error": "HTTPSConnectionPool(host='psc.ap.gov.in', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(host='psc.ap.gov.in', port=443): Failed to resolve 'psc.ap.gov.in' ([Errno -3] Temporary failure in name resolution)\"))"
       },
       {
         "url": "https://portal-psc.ap.gov.in/",
@@ -106,7 +106,7 @@
     "source_id": "gazette",
     "category": "Primary legal documents",
     "url": "https://egazette.gov.in/",
-    "time": "2026-12-07T09:25:02.002116+00:00",
+    "time": "2026-12-08T11:37:48.406678+00:00",
     "status": "failed",
     "discovered": 0,
     "attempts": [
@@ -131,7 +131,7 @@
     "source_id": "isro",
     "category": "Science",
     "url": "https://www.isro.gov.in/Updates.html",
-    "time": "2026-12-07T09:25:00.516553+00:00",
+    "time": "2026-12-08T11:37:45.632497+00:00",
     "status": "ok",
     "discovered": 5,
     "attempts": [
@@ -152,7 +152,7 @@
     "source_id": "express-explained",
     "category": "Newspapers",
     "url": "https://indianexpress.com/section/explained/feed/",
-    "time": "2026-12-07T09:25:00.356032+00:00",
+    "time": "2026-12-08T11:37:45.412544+00:00",
     "status": "failed",
     "discovered": 0,
     "attempts": [
@@ -177,7 +177,7 @@
     "source_id": "express-india",
     "category": "Newspapers",
     "url": "https://indianexpress.com/section/india/feed/",
-    "time": "2026-12-07T09:25:00.332048+00:00",
+    "time": "2026-12-08T11:37:45.386424+00:00",
     "status": "failed",
     "discovered": 0,
     "attempts": [
@@ -208,7 +208,7 @@
     "source_id": "pib-reviews",
     "category": "Historical reconciliation",
     "url": "https://www.pib.gov.in/EventDetail.aspx?ID=1229&reg=3&lang=1",
-    "time": "2026-12-07T09:25:00.201478+00:00",
+    "time": "2026-12-08T11:37:44.731489+00:00",
     "status": "failed",
     "discovered": 0,
     "attempts": [
@@ -227,7 +227,7 @@
     "source_id": "pib-daily",
     "category": "Official releases",
     "url": "https://www.pib.gov.in/allrelease.aspx?reg=3&lang=1",
-    "time": "2026-12-07T09:25:00.201047+00:00",
+    "time": "2026-12-08T11:37:44.730908+00:00",
     "status": "failed",
     "discovered": 0,
     "attempts": [
@@ -264,7 +264,7 @@
     "source_id": "prs-2025",
     "category": "Historical reconciliation",
     "url": "https://prsindia.org/policy/monthly-policy-review?month=All&year=2025",
-    "time": "2026-12-07T09:25:00.201780+00:00",
+    "time": "2026-12-08T11:37:44.731837+00:00",
     "status": "ok",
     "discovered": 12,
     "attempts": [
@@ -285,7 +285,7 @@
     "source_id": "prs-current",
     "category": "Legislation",
     "url": "https://prsindia.org/policy/monthly-policy-review?month=All&year=2026",
-    "time": "2026-12-07T09:25:00.202973+00:00",
+    "time": "2026-12-08T11:37:44.734448+00:00",
     "status": "ok",
     "discovered": 11,
     "attempts": [
@@ -306,9 +306,9 @@
     "source_id": "rbi",
     "category": "Economy",
     "url": "https://www.rbi.org.in/commonman/English/Scripts/PressReleases.aspx",
-    "time": "2026-12-07T09:25:01.765477+00:00",
-    "status": "failed",
-    "discovered": 0,
+    "time": "2026-12-08T11:37:47.799014+00:00",
+    "status": "ok",
+    "discovered": 10,
     "attempts": [
       {
         "url": "https://www.rbi.org.in/commonman/English/Scripts/PressReleases.aspx",
@@ -319,25 +319,22 @@
       {
         "url": "https://www.rbi.org.in/pressreleases_rss.xml",
         "format": "rss",
-        "status": "failed",
-        "error": "418 Client Error: Unknown Code for url: https://www.rbi.org.in/pressreleases_rss.xml"
-      },
-      {
-        "url": "https://website.rbi.org.in/web/rbi/press-releases",
-        "format": "html",
-        "status": "failed",
-        "error": "418 Client Error: Unknown Code for url: https://www.rbi.org.in/"
+        "status": "ok",
+        "http_status": 200,
+        "discovered": 10
       }
     ],
     "source_read": false,
-    "error": "418 Client Error: Unknown Code for url: https://www.rbi.org.in/"
+    "error": "418 Client Error: Unknown Code for url: https://www.rbi.org.in/commonman/English/Scripts/PressReleases.aspx",
+    "route_used": "https://www.rbi.org.in/pressreleases_rss.xml",
+    "fallback_used": true
   },
   {
     "source": "Supreme Court judgments",
     "source_id": "supreme-court",
     "category": "Primary legal documents",
     "url": "https://www.sci.gov.in/judgements-case-no/",
-    "time": "2026-12-07T09:25:03.127848+00:00",
+    "time": "2026-12-08T11:37:49.277285+00:00",
     "status": "review_required",
     "discovered": 0,
     "attempts": [
@@ -371,7 +368,7 @@
     "source_id": "hindu-ap",
     "category": "Andhra Pradesh",
     "url": "https://www.thehindu.com/news/national/andhra-pradesh/feeder/default.rss",
-    "time": "2026-12-07T09:25:00.204528+00:00",
+    "time": "2026-12-08T11:37:44.736110+00:00",
     "status": "ok",
     "discovered": 60,
     "attempts": [
@@ -392,7 +389,7 @@
     "source_id": "hindu-national",
     "category": "Newspapers",
     "url": "https://www.thehindu.com/news/national/feeder/default.rss",
-    "time": "2026-12-07T09:25:00.203648+00:00",
+    "time": "2026-12-08T11:37:44.735430+00:00",
     "status": "ok",
     "discovered": 60,
     "attempts": [
@@ -413,7 +410,7 @@
     "source_id": "vision-daily",
     "category": "Magazine gap checks",
     "url": "https://visionias.in/current-affairs/news-today/archive",
-    "time": "2026-12-07T09:25:00.652772+00:00",
+    "time": "2026-12-08T11:37:45.740889+00:00",
     "status": "failed",
     "discovered": 0,
     "attempts": [
@@ -444,7 +441,7 @@
     "source_id": "vision-monthly",
     "category": "Magazine gap checks",
     "url": "https://visionias.in/current-affairs/monthly-magazine/archive",
-    "time": "2026-12-07T09:25:00.921449+00:00",
+    "time": "2026-12-08T11:37:46.355849+00:00",
     "status": "failed",
     "discovered": 0,
     "attempts": [
