@@ -1,30 +1,11 @@
 # Compilation reading desk
-2026-12-08T11:38:12.527239+00:00
+2026-12-09T12:19:29.534306+00:00
 Secondary sources. Collection dates are not article publication dates; links are not verified study notes.
 
 ## First Principles IAS topic archive
 Provider currently displays June–September 2026; default edition September. Not a November daily feed.
 https://www.firstprinciplesias.com/current-affairs
 
-- [The 81st General Assembly and India's case for Security Council reform](https://www.firstprinciplesias.com/current-affairs/leads/2026-09/india-and-un-security-council-reform)
-- [Choosing the next UN Secretary General](https://www.firstprinciplesias.com/current-affairs/leads/2026-09/choosing-the-next-un-secretary-general)
-- [Rising seas and statehood: the UN declaration](https://www.firstprinciplesias.com/current-affairs/leads/2026-09/un-declaration-on-sea-level-rise)
-- [The new GDP series: growth of 7.8 per cent and the debate on the deflator](https://www.firstprinciplesias.com/current-affairs/leads/2026-09/new-gdp-series)
-- [A fee returns to UPI: the merchant discount rate](https://www.firstprinciplesias.com/current-affairs/leads/2026-09/merchant-discount-rate-on-upi)
-- [Reserves bought, not earned: the swap window and the liquidity glut](https://www.firstprinciplesias.com/current-affairs/leads/2026-09/swap-window-reserves-and-liquidity)
-- [A dry monsoon under a strong El Niño](https://www.firstprinciplesias.com/current-affairs/leads/2026-09/the-2026-monsoon-and-el-nino)
-- [Delhi's winter air: the revised GRAP and a fixed calendar of curbs](https://www.firstprinciplesias.com/current-affairs/leads/2026-09/grap-and-delhi-winter-plan-2026)
-- [Himalayan hazards: lake outbursts and avalanche cascades](https://www.firstprinciplesias.com/current-affairs/leads/2026-09/himalayan-hazards-lake-outbursts-and-avalanche-cascades)
-- [India's carbon market meets a border tax: the UK recognises the Carbon Credit Trading Scheme](https://www.firstprinciplesias.com/current-affairs/leads/2026-09/carbon-credit-trading-scheme-and-uk-cbam)
-- [Weapons in orbit and the gaps in space law](https://www.firstprinciplesias.com/current-affairs/leads/2026-09/weaponisation-of-outer-space)
-- [When AI agents cross the line: the incidents and the pacing debate](https://www.firstprinciplesias.com/current-affairs/leads/2026-09/agentic-ai-incidents-and-pacing-the-frontier)
-- [CAFE III: the new fuel economy norms for cars](https://www.firstprinciplesias.com/current-affairs/leads/2026-09/cafe-norms)
-- [India signs the UN Convention against Cybercrime](https://www.firstprinciplesias.com/current-affairs/leads/2026-09/un-convention-against-cybercrime)
-- [Rethinking population policy: the EAC-PM call to end control incentives](https://www.firstprinciplesias.com/current-affairs/leads/2026-09/rethinking-population-policy)
-- [Two Commissioners dissent and the Supreme Court questions the Chief Election Commissioner's lifelong immunity](https://www.firstprinciplesias.com/current-affairs/leads/2026-10/election-commission-dissent-and-immunity)
-- [Three States' quota laws fall as courts hold the 50 per cent ceiling](https://www.firstprinciplesias.com/current-affairs/leads/2026-10/the-50-per-cent-ceiling-in-the-courts)
-- [Ladakh's groups reject the Centre's Article 371K draft while hill councils are redrawn for eight districts](https://www.firstprinciplesias.com/current-affairs/leads/2026-10/ladakh-article-371k-draft-rejected)
-- [Conversion ends a backward class quota claim, the Supreme Court rules in Tamil Nadu's appeal](https://www.firstprinciplesias.com/current-affairs/leads/2026-10/conversion-and-backward-class-reservation)
 - [India's four point ceasefire plan, and the American waiver of the Russia sanctions law](https://www.firstprinciplesias.com/current-affairs/leads/2026-10/india-ukraine-ceasefire-proposal-and-the-sanctions-waiver)
 - [Green cards barred, oil courted and navigation contested: India and the United States in October](https://www.firstprinciplesias.com/current-affairs/leads/2026-10/india-united-states-green-cards-oil-and-navigation)
 - [West Asia war: Hormuz shut on Iran's conditions, and Houthi missiles hit Riyadh and Dammam](https://www.firstprinciplesias.com/current-affairs/leads/2026-10/west-asia-war-hormuz-conditions-and-the-riyadh-attack)
@@ -46,14 +27,29 @@ https://www.firstprinciplesias.com/current-affairs
 - [Trade margins on 137 cancer drugs capped at 30 per cent after the Supreme Court's daylight dacoity remark](https://www.firstprinciplesias.com/current-affairs/leads/2026-10/cancer-drug-trade-margins-capped)
 - [Social pensions continued to 2031 as the Pradhan Mantri Samajik Sahayata Yojana, with disability cover from 40 per cent](https://www.firstprinciplesias.com/current-affairs/leads/2026-10/nsap-becomes-pm-samajik-sahayata-yojana)
 - [Parliamentary panel wants NEET on screen after the leak, but the risk only changes shape](https://www.firstprinciplesias.com/current-affairs/leads/2026-10/nta-reform-computer-based-testing)
+- [Supreme Court says the two child norm for contesting elections has lost its basis and refers its validity to a larger Bench](https://www.firstprinciplesias.com/current-affairs/leads/2026-11/two-child-norm-for-elections)
+- [Supreme Court rules that the 24 hour limit under Article 22(2) runs from the moment of detention, not formal arrest](https://www.firstprinciplesias.com/current-affairs/leads/2026-11/arrest-clock-starts-at-detention)
+- [Punjab Assembly resolutions seek to reopen the Ravi Beas and Yamuna water sharing in place since 1955](https://www.firstprinciplesias.com/current-affairs/leads/2026-11/punjab-reopens-river-water-sharing)
+- [International Court of Justice finds that Myanmar committed genocide against the Rohingya, its first such finding against a State](https://www.firstprinciplesias.com/current-affairs/leads/2026-11/icj-rohingya-genocide-ruling)
+- [United States, China and Russia hold their first trilateral summit at Shenzhen and issue a Declaration toward Peace](https://www.firstprinciplesias.com/current-affairs/leads/2026-11/shenzhen-trilateral-summit)
+- [Quad holds its first leaders' summit of Trump's present term in Manila and plans its first joint maritime patrol aircraft exercise](https://www.firstprinciplesias.com/current-affairs/leads/2026-11/quad-leaders-summit-manila-2026)
+- [Nepal's Prime Minister Balendra Shah visits India: a ₹15,000 crore package, new rail and pipeline links, and talks on the boundary](https://www.firstprinciplesias.com/current-affairs/leads/2026-11/balendra-shah-visit-and-the-nepal-package)
+- [States to spend about ₹4 lakh crore on unconditional cash transfers in 2026-27, about 1 per cent of GDP, PRS finds](https://www.firstprinciplesias.com/current-affairs/leads/2026-11/state-unconditional-cash-transfers-and-fiscal-strain)
+- [NITI Aayog review of PLI schemes: payouts under 20 per cent of the ₹1.9 lakh crore outlay after six years](https://www.firstprinciplesias.com/current-affairs/leads/2026-11/niti-aayog-review-of-pli-schemes)
+- [COP31 at Antalya ends without a cover decision after a split over fossil fuels](https://www.firstprinciplesias.com/current-affairs/leads/2026-11/cop31-antalya-outcome)
+- [First national sea turtle nesting survey records hundreds of Leatherback nests at Galathea Bay, the Great Nicobar port site](https://www.firstprinciplesias.com/current-affairs/leads/2026-11/sea-turtle-nesting-and-galathea-bay)
+- [India issues guidelines to recognise conserved areas outside protected areas as OECMs for the 30x30 target](https://www.firstprinciplesias.com/current-affairs/leads/2026-11/india-oecm-guidelines-2026)
+- [United States regulator clears Dr. Reddy's generic of lenacapavir, the twice a year HIV prevention shot, at about $40 a year](https://www.firstprinciplesias.com/current-affairs/leads/2026-11/lenacapavir-generic-hiv-prevention-shot)
+- [IndiaAI Mission releases India's own foundation models: EKA-1, Dhīr 2B and 5B, and Chariot-1](https://www.firstprinciplesias.com/current-affairs/leads/2026-11/indian-foundation-models-eka-dhir-chariot)
+- [Rooftop solar inverters that tripped together blacked out Sri Lanka, and India's draft rules let States require batteries](https://www.firstprinciplesias.com/current-affairs/leads/2026-11/sri-lanka-blackout-and-rooftop-solar-risk)
+- [Agnipath revised: a second two year tour for 75 per cent of Agniveers and a path to regular service](https://www.firstprinciplesias.com/current-affairs/leads/2026-11/agnipath-revised-second-tour)
+- [CERT-In sets audit rules for AI systems with a six hour reporting deadline and tests a frontier AI model for flaws](https://www.firstprinciplesias.com/current-affairs/leads/2026-11/cert-in-ai-security-audit-guidelines)
+- [ICMR's SAMPADA survey finds less anaemia than NFHS-5, yet 56 per cent of women and 42 per cent of young children are anaemic](https://www.firstprinciplesias.com/current-affairs/leads/2026-11/sampada-survey-anaemia)
+- [Supreme Court orders red warning labels on packaged foods high in sugar, saturated fat or salt](https://www.firstprinciplesias.com/current-affairs/leads/2026-11/front-of-pack-warning-labels-supreme-court)
 ## Legacy IAS newspaper and PIB digests
 
 https://www.legacyias.com/feed/
 
-- [PIB Summaries 26 November 2026](https://www.legacyias.com/pib-summaries-26-november-2026/)
-- [Editorials/Opinions Analysis For UPSC 27 November 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-27-november-2026/)
-- [PIB Summaries 27 November 2026](https://www.legacyias.com/pib-summaries-27-november-2026/)
-- [Current Affairs Quiz 26 November 2026](https://www.legacyias.com/current-affairs-quiz-26-november-2026/)
 - [Current Affairs 28 November 2026](https://www.legacyias.com/current-affairs-28-november-2026/)
 - [Current Affairs Quiz 28 November 2026](https://www.legacyias.com/current-affairs-quiz-28-november-2026/)
 - [Editorials/Opinions Analysis For UPSC 28 November 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-28-november-2026/)
@@ -90,6 +86,10 @@ https://www.legacyias.com/feed/
 - [Current Affairs 08 December 2026](https://www.legacyias.com/current-affairs-08-december-2026/)
 - [Editorials/Opinions Analysis For UPSC 08 December 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-08-december-2026/)
 - [PIB Summaries 08 December 2026](https://www.legacyias.com/pib-summaries-08-december-2026/)
+- [Current Affairs Quiz 09 December 2026](https://www.legacyias.com/current-affairs-quiz-09-december-2026/)
+- [Current Affairs 09 December 2026](https://www.legacyias.com/current-affairs-09-december-2026/)
+- [Editorials/Opinions Analysis For UPSC 09 December 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-09-december-2026/)
+- [PIB Summaries 09 December 2026](https://www.legacyias.com/pib-summaries-09-december-2026/)
 ## Insights IAS daily current affairs and PIB digest
 
 https://www.insightsonindia.com/feed/
@@ -132,6 +132,8 @@ https://www.insightsonindia.com/feed/
 - [UPSC Editorial Analysis: Directive Principles of State Policy](https://www.insightsonindia.com/2026/12/07/upsc-editorial-analysis-directive-principles-of-state-policy/)
 - [UPSC Current Affairs Quiz – 8 December 2026 | Daily Prelims Quiz](https://www.insightsonindia.com/2026/12/08/upsc-current-affairs-quiz-8-december-2026-daily-prelims-quiz/)
 - [UPSC CURRENT AFFAIRS – 8 DECEMBER 2026](https://www.insightsonindia.com/2026/12/08/upsc-current-affairs-8-december-2026/)
+- [UPSC Current Affairs Quiz – 9 December 2026 | Daily Prelims Quiz](https://www.insightsonindia.com/2026/12/09/upsc-current-affairs-quiz-9-december-2026-daily-prelims-quiz/)
+- [UPSC CURRENT AFFAIRS – 9 DECEMBER 2026](https://www.insightsonindia.com/2026/12/09/upsc-current-affairs-9-december-2026/)
 ## ForumIAS 9 PM monthly newspaper compilations
 Historical monthly archive; inspect edition dates, not collection date.
 https://forumias.com/blog/tag/9-pm-monthly/
