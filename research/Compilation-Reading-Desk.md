@@ -1,5 +1,5 @@
 # Compilation reading desk
-2026-12-11T16:02:56.330078+00:00
+2026-12-12T15:20:40.850304+00:00
 Secondary sources. Collection dates are not article publication dates; links are not verified study notes.
 
 ## First Principles IAS topic archive
@@ -50,10 +50,6 @@ https://www.firstprinciplesias.com/current-affairs
 
 https://www.legacyias.com/feed/
 
-- [Editorials/Opinions Analysis For UPSC 30 November 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-30-november-2026/)
-- [PIB Summaries 30 November 2026](https://www.legacyias.com/pib-summaries-30-november-2026/)
-- [Current Affairs Quiz 01 December 2026](https://www.legacyias.com/current-affairs-quiz-01-december-2026/)
-- [Current Affairs 01 December 2026](https://www.legacyias.com/current-affairs-01-december-2026/)
 - [Editorials/Opinions Analysis For UPSC 01 December 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-01-december-2026/)
 - [PIB Summaries 01 December 2026](https://www.legacyias.com/pib-summaries-01-december-2026/)
 - [NOVEMBER 2026 CURRENT AFFAIRS | MONTHLY COMPILATION | LEGACY IAS ACADEMY](https://www.legacyias.com/november-2026-current-affairs-monthly-compilation/)
@@ -90,11 +86,14 @@ https://www.legacyias.com/feed/
 - [Current Affairs 11 December 2026](https://www.legacyias.com/current-affairs-11-december-2026/)
 - [Editorials/Opinions Analysis For UPSC 11 December 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-11-december-2026/)
 - [PIB Summaries 11 December 2026](https://www.legacyias.com/pib-summaries-11-december-2026/)
+- [Current Affairs 12 December 2026](https://www.legacyias.com/current-affairs-12-december-2026/)
+- [Current Affairs Quiz 12 December 2026](https://www.legacyias.com/current-affairs-quiz-12-december-2026/)
+- [PIB Summaries 12 December 2026](https://www.legacyias.com/pib-summaries-12-december-2026/)
+- [Editorials/Opinions Analysis For UPSC 12 December 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-12-december-2026/)
 ## Insights IAS daily current affairs and PIB digest
 
 https://www.insightsonindia.com/feed/
 
-- [UPSC Editorials Quiz : 14 November 2026](https://www.insightsonindia.com/2026/11/14/upsc-editorials-quiz-14-november-2026/)
 - [UPSC Current Affairs Quiz – 14 November 2026 | Daily Prelims Quiz](https://www.insightsonindia.com/2026/11/14/upsc-current-affairs-quiz-14-november-2026-daily-prelims-quiz/)
 - [UPSC CURRENT AFFAIRS – 14 NOVEMBER 2026](https://www.insightsonindia.com/2026/11/14/upsc-current-affairs-14-november-2026/)
 - [UPSC Editorials Quiz : 16 November 2026](https://www.insightsonindia.com/2026/11/16/upsc-editorials-quiz-16-november-2026/)
@@ -134,6 +133,7 @@ https://www.insightsonindia.com/feed/
 - [UPSC CURRENT AFFAIRS – 10 DECEMBER 2026](https://www.insightsonindia.com/2026/12/10/upsc-current-affairs-10-december-2026/)
 - [UPSC Current Affairs Quiz – 10 December 2026 | Daily Prelims Quiz](https://www.insightsonindia.com/2026/12/11/upsc-current-affairs-quiz-10-december-2026-daily-prelims-quiz-2/)
 - [UPSC CURRENT AFFAIRS – 11 DECEMBER 2026](https://www.insightsonindia.com/2026/12/11/upsc-current-affairs-11-december-2026/)
+- [UPSC CURRENT AFFAIRS – 12 DECEMBER 2026](https://www.insightsonindia.com/2026/12/12/upsc-current-affairs-12-december-2026/)
 ## ForumIAS 9 PM monthly newspaper compilations
 Historical monthly archive; inspect edition dates, not collection date.
 https://forumias.com/blog/tag/9-pm-monthly/
