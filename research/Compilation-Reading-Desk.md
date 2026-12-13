@@ -1,5 +1,5 @@
 # Compilation reading desk
-2026-12-12T15:20:40.850304+00:00
+2026-12-13T14:07:26.057792+00:00
 Secondary sources. Collection dates are not article publication dates; links are not verified study notes.
 
 ## First Principles IAS topic archive
