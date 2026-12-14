@@ -1,5 +1,5 @@
 # Compilation reading desk
-2026-12-13T14:07:26.057792+00:00
+2026-12-14T15:14:57.507351+00:00
 Secondary sources. Collection dates are not article publication dates; links are not verified study notes.
 
 ## First Principles IAS topic archive
@@ -50,10 +50,6 @@ https://www.firstprinciplesias.com/current-affairs
 
 https://www.legacyias.com/feed/
 
-- [Editorials/Opinions Analysis For UPSC 01 December 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-01-december-2026/)
-- [PIB Summaries 01 December 2026](https://www.legacyias.com/pib-summaries-01-december-2026/)
-- [NOVEMBER 2026 CURRENT AFFAIRS | MONTHLY COMPILATION | LEGACY IAS ACADEMY](https://www.legacyias.com/november-2026-current-affairs-monthly-compilation/)
-- [Current Affairs Quiz 02 December 2026](https://www.legacyias.com/current-affairs-quiz-02-december-2026/)
 - [Current Affairs 02 December 2026](https://www.legacyias.com/current-affairs-02-december-2026/)
 - [PIB Summaries 02 December 2026](https://www.legacyias.com/pib-summaries-02-december-2026/)
 - [Editorials/Opinions Analysis For UPSC 02 December 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-02-december-2026/)
@@ -90,6 +86,10 @@ https://www.legacyias.com/feed/
 - [Current Affairs Quiz 12 December 2026](https://www.legacyias.com/current-affairs-quiz-12-december-2026/)
 - [PIB Summaries 12 December 2026](https://www.legacyias.com/pib-summaries-12-december-2026/)
 - [Editorials/Opinions Analysis For UPSC 12 December 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-12-december-2026/)
+- [Current Affairs Quiz 14 December 2026](https://www.legacyias.com/current-affairs-quiz-14-december-2026/)
+- [Current Affairs 14 December 2026](https://www.legacyias.com/current-affairs-14-december-2026/)
+- [Editorials/Opinions Analysis For UPSC 14 December 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-14-december-2026/)
+- [PIB Summaries 14 December 2026](https://www.legacyias.com/pib-summaries-14-december-2026/)
 ## Insights IAS daily current affairs and PIB digest
 
 https://www.insightsonindia.com/feed/
