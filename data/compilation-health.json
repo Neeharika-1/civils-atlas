@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-16T12:03:55.733870+00:00",
+  "updated_at": "2026-12-17T06:52:12.854244+00:00",
   "tested": 6,
   "working": 6,
-  "new_links": 5,
+  "new_links": 4,
   "scope": "Compilation metadata only; publisher text is not copied, and original source utilisation/facts are not verified.",
   "results": [
     {
@@ -10,7 +10,7 @@
       "source_id": "first-principles",
       "category": "Secondary compilations",
       "url": "https://www.firstprinciplesias.com/current-affairs",
-      "time": "2026-12-16T12:03:53.388765+00:00",
+      "time": "2026-12-17T06:52:10.114250+00:00",
       "status": "ok",
       "discovered": 19,
       "attempts": [
@@ -33,9 +33,9 @@
       "source_id": "legacy-daily",
       "category": "Secondary compilations",
       "url": "https://www.legacyias.com/feed/",
-      "time": "2026-12-16T12:03:53.389260+00:00",
+      "time": "2026-12-17T06:52:10.114711+00:00",
       "status": "ok",
-      "discovered": 6,
+      "discovered": 7,
       "attempts": [
         {
           "url": "https://www.legacyias.com/feed/",
@@ -56,7 +56,7 @@
       "source_id": "insights-daily",
       "category": "Secondary compilations",
       "url": "https://www.insightsonindia.com/feed/",
-      "time": "2026-12-16T12:03:53.389763+00:00",
+      "time": "2026-12-17T06:52:10.115075+00:00",
       "status": "ok",
       "discovered": 1,
       "attempts": [
@@ -79,7 +79,7 @@
       "source_id": "forum-monthly",
       "category": "Secondary compilations",
       "url": "https://forumias.com/blog/tag/9-pm-monthly/",
-      "time": "2026-12-16T12:03:53.391994+00:00",
+      "time": "2026-12-17T06:52:10.116380+00:00",
       "status": "ok",
       "discovered": 10,
       "attempts": [
@@ -102,7 +102,7 @@
       "source_id": "legacy-pib-daily",
       "category": "Secondary compilations",
       "url": "https://www.legacyias.com/current-affairs-datewise/daily-pib-summaries/",
-      "time": "2026-12-16T12:03:53.393765+00:00",
+      "time": "2026-12-17T06:52:10.118528+00:00",
       "status": "ok",
       "discovered": 1,
       "attempts": [
@@ -125,7 +125,7 @@
       "source_id": "legacy-pib-monthly",
       "category": "Secondary compilations",
       "url": "https://www.legacyias.com/pib-monthly-compilations/",
-      "time": "2026-12-16T12:03:53.891346+00:00",
+      "time": "2026-12-17T06:52:11.500163+00:00",
       "status": "ok",
       "discovered": 20,
       "attempts": [
