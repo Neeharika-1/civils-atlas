@@ -1,5 +1,5 @@
 # Compilation reading desk
-2026-12-17T06:52:12.854244+00:00
+2026-12-18T06:12:06.603284+00:00
 Secondary sources. Collection dates are not article publication dates; links are not verified study notes.
 
 ## First Principles IAS topic archive
@@ -50,7 +50,6 @@ https://www.firstprinciplesias.com/current-affairs
 
 https://www.legacyias.com/feed/
 
-- [Current Affairs Quiz 07 December 2026](https://www.legacyias.com/current-affairs-quiz-07-december-2026/)
 - [Current Affairs 07 December 2026](https://www.legacyias.com/current-affairs-07-december-2026/)
 - [PIB Summaries 07 December 2026](https://www.legacyias.com/pib-summaries-07-december-2026/)
 - [Editorials/Opinions Analysis For UPSC 07 December 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-07-december-2026/)
@@ -90,6 +89,7 @@ https://www.legacyias.com/feed/
 - [Current Affairs 17 December 2026](https://www.legacyias.com/current-affairs-17-december-2026/)
 - [PIB Summaries 17 December 2026](https://www.legacyias.com/pib-summaries-17-december-2026/)
 - [Editorials/Opinions Analysis For UPSC 17 December 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-17-december-2026/)
+- [Current Affairs Quiz 17 December 2026](https://www.legacyias.com/current-affairs-quiz-17-december-2026/)
 ## Insights IAS daily current affairs and PIB digest
 
 https://www.insightsonindia.com/feed/
