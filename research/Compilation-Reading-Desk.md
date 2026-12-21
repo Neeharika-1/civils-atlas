@@ -1,5 +1,5 @@
 # Compilation reading desk
-2026-12-20T05:53:52.743830+00:00
+2026-12-21T06:51:01.772237+00:00
 Secondary sources. Collection dates are not article publication dates; links are not verified study notes.
 
 ## First Principles IAS topic archive
@@ -94,9 +94,6 @@ https://www.legacyias.com/feed/
 
 https://www.insightsonindia.com/feed/
 
-- [UPSC Editorial Analysis: Judicial Transfers vs. Speedy Justice](https://www.insightsonindia.com/2026/11/19/upsc-editorial-analysis-judicial-transfers-vs-speedy-justice/)
-- [UPSC Editorials Quiz : 19 November 2026](https://www.insightsonindia.com/2026/11/19/upsc-editorials-quiz-19-november-2026/)
-- [UPSC Editorials Quiz : 20 November 2026](https://www.insightsonindia.com/2026/11/20/upsc-editorials-quiz-20-november-2026/)
 - [UPSC Editorials Quiz : 21 November 2026](https://www.insightsonindia.com/2026/11/21/upsc-editorials-quiz-21-november-2026/)
 - [UPSC Current Affairs Quiz – 21 November 2026 | Daily Prelims Quiz](https://www.insightsonindia.com/2026/11/21/upsc-current-affairs-quiz-21-november-2026-daily-prelims-quiz/)
 - [UPSC CURRENT AFFAIRS – 21 NOVEMBER 2026](https://www.insightsonindia.com/2026/11/21/upsc-current-affairs-21-november-2026/)
@@ -134,6 +131,9 @@ https://www.insightsonindia.com/feed/
 - [UPSC Editorials Quiz : 17 December 2026](https://www.insightsonindia.com/2026/12/17/upsc-editorials-quiz-17-december-2026/)
 - [UPSC Editorials Quiz : 19 December 2026](https://www.insightsonindia.com/2026/12/19/upsc-editorials-quiz-19-december-2026/)
 - [UPSC CURRENT AFFAIRS – 19 DECEMBER 2026](https://www.insightsonindia.com/2026/12/19/upsc-current-affairs-19-december-2026/)
+- [COMPILATION UPSC Editorials Quiz – November 2026](https://www.insightsonindia.com/2026/12/21/compilation-upsc-editorials-quiz-november-2026/)
+- [COMPILATIONS Insights into Editorials – November 2026](https://www.insightsonindia.com/2026/12/21/compilations-insights-into-editorials-november-2026/)
+- [UPSC Editorials Quiz : 21 December 2026](https://www.insightsonindia.com/2026/12/21/upsc-editorials-quiz-21-december-2026/)
 ## ForumIAS 9 PM monthly newspaper compilations
 Historical monthly archive; inspect edition dates, not collection date.
 https://forumias.com/blog/tag/9-pm-monthly/
