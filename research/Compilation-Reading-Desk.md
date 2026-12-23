@@ -1,5 +1,5 @@
 # Compilation reading desk
-2026-12-22T07:18:07.387102+00:00
+2026-12-23T06:52:43.678971+00:00
 Secondary sources. Collection dates are not article publication dates; links are not verified study notes.
 
 ## First Principles IAS topic archive
@@ -50,12 +50,6 @@ https://www.firstprinciplesias.com/current-affairs
 
 https://www.legacyias.com/feed/
 
-- [Current Affairs Quiz 10 December 2026](https://www.legacyias.com/current-affairs-quiz-10-december-2026/)
-- [Current Affairs 10 December 2026](https://www.legacyias.com/current-affairs-10-december-2026/)
-- [Editorials/Opinions Analysis For UPSC 10 December 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-10-december-2026/)
-- [PIB Summaries 10 December 2026](https://www.legacyias.com/pib-summaries-10-december-2026/)
-- [Current Affairs Quiz 11 December 2026](https://www.legacyias.com/current-affairs-quiz-11-december-2026/)
-- [Current Affairs 11 December 2026](https://www.legacyias.com/current-affairs-11-december-2026/)
 - [Editorials/Opinions Analysis For UPSC 11 December 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-11-december-2026/)
 - [PIB Summaries 11 December 2026](https://www.legacyias.com/pib-summaries-11-december-2026/)
 - [Current Affairs 12 December 2026](https://www.legacyias.com/current-affairs-12-december-2026/)
@@ -90,12 +84,16 @@ https://www.legacyias.com/feed/
 - [Current Affairs 21 December 2026](https://www.legacyias.com/current-affairs-21-december-2026/)
 - [Editorials/Opinions Analysis For UPSC 21 December 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-21-december-2026/)
 - [PIB Summaries 21 December 2026](https://www.legacyias.com/pib-summaries-21-december-2026/)
+- [Editorials/Opinions Analysis For UPSC 23 December 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-23-december-2026/)
+- [PIB Summaries 23 December 2026](https://www.legacyias.com/pib-summaries-23-december-2026/)
+- [Current Affairs Quiz 22 December 2026](https://www.legacyias.com/current-affairs-quiz-22-december-2026/)
+- [Current Affairs 22 December 2026](https://www.legacyias.com/current-affairs-22-december-2026/)
+- [Editorials/Opinions Analysis For UPSC 22 December 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-22-december-2026/)
+- [PIB Summaries 22 December 2026](https://www.legacyias.com/pib-summaries-22-december-2026/)
 ## Insights IAS daily current affairs and PIB digest
 
 https://www.insightsonindia.com/feed/
 
-- [UPSC Current Affairs Quiz – 21 November 2026 | Daily Prelims Quiz](https://www.insightsonindia.com/2026/11/21/upsc-current-affairs-quiz-21-november-2026-daily-prelims-quiz/)
-- [UPSC CURRENT AFFAIRS – 21 NOVEMBER 2026](https://www.insightsonindia.com/2026/11/21/upsc-current-affairs-21-november-2026/)
 - [UPSC CURRENT AFFAIRS – 23 NOVEMBER 2026](https://www.insightsonindia.com/2026/11/23/upsc-current-affairs-23-november-2026/)
 - [UPSC Current Affairs Quiz – 24 November 2026 | Daily Prelims Quiz](https://www.insightsonindia.com/2026/11/24/upsc-current-affairs-quiz-24-november-2026-daily-prelims-quiz/)
 - [UPSC CURRENT AFFAIRS 24 NOVEMBER 2026](https://www.insightsonindia.com/2026/11/24/upsc-current-affairs-24-november-2026/)
@@ -134,6 +132,8 @@ https://www.insightsonindia.com/feed/
 - [COMPILATIONS Insights into Editorials – November 2026](https://www.insightsonindia.com/2026/12/21/compilations-insights-into-editorials-november-2026/)
 - [UPSC Editorials Quiz : 21 December 2026](https://www.insightsonindia.com/2026/12/21/upsc-editorials-quiz-21-december-2026/)
 - [UPSC Editorials Quiz : 22 December 2026](https://www.insightsonindia.com/2026/12/22/upsc-editorials-quiz-22-december-2026/)
+- [UPSC Editorial Analysis: India–Canada Relations](https://www.insightsonindia.com/2026/12/23/upsc-editorial-analysis-india-canada-relations/)
+- [UPSC Editorials Quiz : 23 December 2026](https://www.insightsonindia.com/2026/12/23/upsc-editorials-quiz-23-december-2026/)
 ## ForumIAS 9 PM monthly newspaper compilations
 Historical monthly archive; inspect edition dates, not collection date.
 https://forumias.com/blog/tag/9-pm-monthly/
