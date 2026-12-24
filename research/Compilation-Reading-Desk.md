@@ -1,5 +1,5 @@
 # Compilation reading desk
-2026-12-23T06:52:43.678971+00:00
+2026-12-24T07:00:48.321288+00:00
 Secondary sources. Collection dates are not article publication dates; links are not verified study notes.
 
 ## First Principles IAS topic archive
@@ -50,8 +50,6 @@ https://www.firstprinciplesias.com/current-affairs
 
 https://www.legacyias.com/feed/
 
-- [Editorials/Opinions Analysis For UPSC 11 December 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-11-december-2026/)
-- [PIB Summaries 11 December 2026](https://www.legacyias.com/pib-summaries-11-december-2026/)
 - [Current Affairs 12 December 2026](https://www.legacyias.com/current-affairs-12-december-2026/)
 - [Current Affairs Quiz 12 December 2026](https://www.legacyias.com/current-affairs-quiz-12-december-2026/)
 - [PIB Summaries 12 December 2026](https://www.legacyias.com/pib-summaries-12-december-2026/)
@@ -90,6 +88,8 @@ https://www.legacyias.com/feed/
 - [Current Affairs 22 December 2026](https://www.legacyias.com/current-affairs-22-december-2026/)
 - [Editorials/Opinions Analysis For UPSC 22 December 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-22-december-2026/)
 - [PIB Summaries 22 December 2026](https://www.legacyias.com/pib-summaries-22-december-2026/)
+- [Current Affairs Quiz 23 December 2026](https://www.legacyias.com/current-affairs-quiz-23-december-2026/)
+- [Current Affairs 23 December 2026](https://www.legacyias.com/current-affairs-23-december-2026/)
 ## Insights IAS daily current affairs and PIB digest
 
 https://www.insightsonindia.com/feed/
