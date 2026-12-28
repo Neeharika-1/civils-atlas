@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T06:50:30.788730+00:00",
+  "updated_at": "2026-12-28T07:42:17.491496+00:00",
   "fully_utilised": false,
   "scope": "Endpoint access is not article reading. Archive domain references are historical, not proof of daily utilisation.",
   "sources": [
@@ -62,7 +62,7 @@
       "name": "Indian Express India",
       "category": "Newspapers",
       "required": true,
-      "status": "ok",
+      "status": "failed",
       "archive_notes_referencing_domain": 5,
       "today_utilisation_verified": false
     },
@@ -71,7 +71,7 @@
       "name": "Indian Express Explained",
       "category": "Newspapers",
       "required": true,
-      "status": "ok",
+      "status": "failed",
       "archive_notes_referencing_domain": 5,
       "today_utilisation_verified": false
     },
