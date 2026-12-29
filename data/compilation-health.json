@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T07:42:20.744800+00:00",
+  "updated_at": "2026-12-29T07:53:23.662146+00:00",
   "tested": 6,
   "working": 6,
   "new_links": 5,
@@ -10,7 +10,7 @@
       "source_id": "first-principles",
       "category": "Secondary compilations",
       "url": "https://www.firstprinciplesias.com/current-affairs",
-      "time": "2026-12-28T07:42:17.806900+00:00",
+      "time": "2026-12-29T07:53:20.442192+00:00",
       "status": "ok",
       "discovered": 19,
       "attempts": [
@@ -33,7 +33,7 @@
       "source_id": "legacy-daily",
       "category": "Secondary compilations",
       "url": "https://www.legacyias.com/feed/",
-      "time": "2026-12-28T07:42:17.807303+00:00",
+      "time": "2026-12-29T07:53:20.442760+00:00",
       "status": "ok",
       "discovered": 8,
       "attempts": [
@@ -56,7 +56,7 @@
       "source_id": "insights-daily",
       "category": "Secondary compilations",
       "url": "https://www.insightsonindia.com/feed/",
-      "time": "2026-12-28T07:42:17.807602+00:00",
+      "time": "2026-12-29T07:53:20.444202+00:00",
       "status": "ok",
       "discovered": 1,
       "attempts": [
@@ -79,7 +79,7 @@
       "source_id": "forum-monthly",
       "category": "Secondary compilations",
       "url": "https://forumias.com/blog/tag/9-pm-monthly/",
-      "time": "2026-12-28T07:42:17.808804+00:00",
+      "time": "2026-12-29T07:53:20.447166+00:00",
       "status": "ok",
       "discovered": 10,
       "attempts": [
@@ -102,7 +102,7 @@
       "source_id": "legacy-pib-daily",
       "category": "Secondary compilations",
       "url": "https://www.legacyias.com/current-affairs-datewise/daily-pib-summaries/",
-      "time": "2026-12-28T07:42:17.810526+00:00",
+      "time": "2026-12-29T07:53:20.448021+00:00",
       "status": "ok",
       "discovered": 1,
       "attempts": [
@@ -125,7 +125,7 @@
       "source_id": "legacy-pib-monthly",
       "category": "Secondary compilations",
       "url": "https://www.legacyias.com/pib-monthly-compilations/",
-      "time": "2026-12-28T07:42:18.405869+00:00",
+      "time": "2026-12-29T07:53:22.057298+00:00",
       "status": "ok",
       "discovered": 20,
       "attempts": [
