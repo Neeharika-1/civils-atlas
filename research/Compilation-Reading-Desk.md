@@ -1,5 +1,5 @@
 # Compilation reading desk
-2026-12-29T07:53:23.662146+00:00
+2026-12-30T07:37:16.900118+00:00
 Secondary sources. Collection dates are not article publication dates; links are not verified study notes.
 
 ## First Principles IAS topic archive
@@ -50,10 +50,6 @@ https://www.firstprinciplesias.com/current-affairs
 
 https://www.legacyias.com/feed/
 
-- [Current Affairs 17 December 2026](https://www.legacyias.com/current-affairs-17-december-2026/)
-- [PIB Summaries 17 December 2026](https://www.legacyias.com/pib-summaries-17-december-2026/)
-- [Editorials/Opinions Analysis For UPSC 17 December 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-17-december-2026/)
-- [Current Affairs Quiz 17 December 2026](https://www.legacyias.com/current-affairs-quiz-17-december-2026/)
 - [Editorials/Opinions Analysis For UPSC 19 December 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-19-december-2026/)
 - [Current Affairs Quiz 18 December 2026](https://www.legacyias.com/current-affairs-quiz-18-december-2026/)
 - [Current Affairs 18 December 2026](https://www.legacyias.com/current-affairs-18-december-2026/)
@@ -90,6 +86,10 @@ https://www.legacyias.com/feed/
 - [Current Affairs 29 December 2026](https://www.legacyias.com/current-affairs-29-december-2026/)
 - [Editorials/Opinions Analysis For UPSC 29 December 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-29-december-2026/)
 - [PIB Summaries 29 December 2026](https://www.legacyias.com/pib-summaries-29-december-2026/)
+- [Current Affairs Quiz 30 December 2026](https://www.legacyias.com/current-affairs-quiz-30-december-2026/)
+- [Current Affairs 30 December 2026](https://www.legacyias.com/current-affairs-30-december-2026/)
+- [Editorials/Opinions Analysis For UPSC 30 December 2026](https://www.legacyias.com/editorials-opinions-analysis-for-upsc-30-december-2026/)
+- [PIB Summaries 30 December 2026](https://www.legacyias.com/pib-summaries-30-december-2026/)
 ## Insights IAS daily current affairs and PIB digest
 
 https://www.insightsonindia.com/feed/
