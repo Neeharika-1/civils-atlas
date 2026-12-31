@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-30T07:37:16.900118+00:00",
+  "updated_at": "2026-12-31T07:40:05.646806+00:00",
   "tested": 6,
-  "working": 5,
-  "new_links": 4,
+  "working": 6,
+  "new_links": 2,
   "scope": "Compilation metadata only; publisher text is not copied, and original source utilisation/facts are not verified.",
   "results": [
     {
@@ -10,7 +10,7 @@
       "source_id": "first-principles",
       "category": "Secondary compilations",
       "url": "https://www.firstprinciplesias.com/current-affairs",
-      "time": "2026-12-30T07:37:13.980732+00:00",
+      "time": "2026-12-31T07:40:02.574434+00:00",
       "status": "ok",
       "discovered": 19,
       "attempts": [
@@ -33,7 +33,7 @@
       "source_id": "legacy-daily",
       "category": "Secondary compilations",
       "url": "https://www.legacyias.com/feed/",
-      "time": "2026-12-30T07:37:13.981898+00:00",
+      "time": "2026-12-31T07:40:02.574981+00:00",
       "status": "ok",
       "discovered": 7,
       "attempts": [
@@ -56,20 +56,21 @@
       "source_id": "insights-daily",
       "category": "Secondary compilations",
       "url": "https://www.insightsonindia.com/feed/",
-      "time": "2026-12-30T07:37:13.982626+00:00",
-      "status": "review_required",
-      "discovered": 0,
+      "time": "2026-12-31T07:40:02.576436+00:00",
+      "status": "ok",
+      "discovered": 2,
       "attempts": [
         {
           "url": "https://www.insightsonindia.com/feed/",
           "format": "rss",
-          "status": "review_required",
+          "status": "ok",
           "http_status": 200,
-          "discovered": 0
+          "discovered": 5
         }
       ],
       "source_read": false,
-      "error": "No matching items extracted. Manual check required; not evidence of no news.",
+      "route_used": "https://www.insightsonindia.com/feed/",
+      "fallback_used": false,
       "secondary_source": true,
       "coverage_note": ""
     },
@@ -78,7 +79,7 @@
       "source_id": "forum-monthly",
       "category": "Secondary compilations",
       "url": "https://forumias.com/blog/tag/9-pm-monthly/",
-      "time": "2026-12-30T07:37:13.983382+00:00",
+      "time": "2026-12-31T07:40:02.578311+00:00",
       "status": "ok",
       "discovered": 10,
       "attempts": [
@@ -101,7 +102,7 @@
       "source_id": "legacy-pib-daily",
       "category": "Secondary compilations",
       "url": "https://www.legacyias.com/current-affairs-datewise/daily-pib-summaries/",
-      "time": "2026-12-30T07:37:13.983890+00:00",
+      "time": "2026-12-31T07:40:02.579162+00:00",
       "status": "ok",
       "discovered": 1,
       "attempts": [
@@ -124,7 +125,7 @@
       "source_id": "legacy-pib-monthly",
       "category": "Secondary compilations",
       "url": "https://www.legacyias.com/pib-monthly-compilations/",
-      "time": "2026-12-30T07:37:15.363459+00:00",
+      "time": "2026-12-31T07:40:03.244068+00:00",
       "status": "ok",
       "discovered": 20,
       "attempts": [
