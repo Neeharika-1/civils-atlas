@@ -1,8 +1,8 @@
 {
-  "updated_at": "2027-01-01T07:51:53.814360+00:00",
+  "updated_at": "2027-01-02T07:28:43.683293+00:00",
   "tested": 6,
-  "working": 6,
-  "new_links": 5,
+  "working": 3,
+  "new_links": 1,
   "scope": "Compilation metadata only; publisher text is not copied, and original source utilisation/facts are not verified.",
   "results": [
     {
@@ -10,7 +10,7 @@
       "source_id": "first-principles",
       "category": "Secondary compilations",
       "url": "https://www.firstprinciplesias.com/current-affairs",
-      "time": "2027-01-01T07:51:51.482981+00:00",
+      "time": "2027-01-02T07:28:41.530494+00:00",
       "status": "ok",
       "discovered": 19,
       "attempts": [
@@ -33,21 +33,19 @@
       "source_id": "legacy-daily",
       "category": "Secondary compilations",
       "url": "https://www.legacyias.com/feed/",
-      "time": "2027-01-01T07:51:51.483525+00:00",
-      "status": "ok",
-      "discovered": 8,
+      "time": "2027-01-02T07:28:41.530964+00:00",
+      "status": "failed",
+      "discovered": 0,
       "attempts": [
         {
           "url": "https://www.legacyias.com/feed/",
           "format": "rss",
-          "status": "ok",
-          "http_status": 200,
-          "discovered": 10
+          "status": "failed",
+          "error": "HTTPSConnectionPool(host='www.legacyias.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))"
         }
       ],
       "source_read": false,
-      "route_used": "https://www.legacyias.com/feed/",
-      "fallback_used": false,
+      "error": "HTTPSConnectionPool(host='www.legacyias.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))",
       "secondary_source": true,
       "coverage_note": ""
     },
@@ -56,7 +54,7 @@
       "source_id": "insights-daily",
       "category": "Secondary compilations",
       "url": "https://www.insightsonindia.com/feed/",
-      "time": "2027-01-01T07:51:51.485654+00:00",
+      "time": "2027-01-02T07:28:41.532131+00:00",
       "status": "ok",
       "discovered": 1,
       "attempts": [
@@ -79,7 +77,7 @@
       "source_id": "forum-monthly",
       "category": "Secondary compilations",
       "url": "https://forumias.com/blog/tag/9-pm-monthly/",
-      "time": "2027-01-01T07:51:51.486662+00:00",
+      "time": "2027-01-02T07:28:41.533393+00:00",
       "status": "ok",
       "discovered": 10,
       "attempts": [
@@ -102,21 +100,19 @@
       "source_id": "legacy-pib-daily",
       "category": "Secondary compilations",
       "url": "https://www.legacyias.com/current-affairs-datewise/daily-pib-summaries/",
-      "time": "2027-01-01T07:51:51.487541+00:00",
-      "status": "ok",
-      "discovered": 1,
+      "time": "2027-01-02T07:28:41.534130+00:00",
+      "status": "failed",
+      "discovered": 0,
       "attempts": [
         {
           "url": "https://www.legacyias.com/current-affairs-datewise/daily-pib-summaries/",
           "format": "html",
-          "status": "ok",
-          "http_status": 200,
-          "discovered": 1
+          "status": "failed",
+          "error": "HTTPSConnectionPool(host='www.legacyias.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))"
         }
       ],
       "source_read": false,
-      "route_used": "https://www.legacyias.com/current-affairs-datewise/daily-pib-summaries/",
-      "fallback_used": false,
+      "error": "HTTPSConnectionPool(host='www.legacyias.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))",
       "secondary_source": true,
       "coverage_note": ""
     },
@@ -125,21 +121,19 @@
       "source_id": "legacy-pib-monthly",
       "category": "Secondary compilations",
       "url": "https://www.legacyias.com/pib-monthly-compilations/",
-      "time": "2027-01-01T07:51:52.162313+00:00",
-      "status": "ok",
-      "discovered": 20,
+      "time": "2027-01-02T07:28:42.010784+00:00",
+      "status": "failed",
+      "discovered": 0,
       "attempts": [
         {
           "url": "https://www.legacyias.com/pib-monthly-compilations/",
           "format": "html",
-          "status": "ok",
-          "http_status": 200,
-          "discovered": 20
+          "status": "failed",
+          "error": "HTTPSConnectionPool(host='www.legacyias.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))"
         }
       ],
       "source_read": false,
-      "route_used": "https://www.legacyias.com/pib-monthly-compilations/",
-      "fallback_used": false,
+      "error": "HTTPSConnectionPool(host='www.legacyias.com', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))",
       "secondary_source": true,
       "coverage_note": ""
     }
